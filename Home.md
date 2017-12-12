@@ -19,7 +19,7 @@ echo \"rpcpassword=password\" \>\>\~/.koto/koto.conf
 （username、passwordをそれぞれ、rpcのユーザー名、パスワードに書き換えてください。）  
 
 #### GUIを使う場合  
-https://github.com/koto-dev/zcash-swing-wallet-uiの説明に沿って`KotoSwingWalletUI.jar`をビルドします。
+https://github.com/koto-dev/zcash-swing-wallet-ui の説明に沿って`KotoSwingWalletUI.jar`をビルドします。
 > sudo apt-get install git default-jdk ant  
 sudo yum install java-1.8.0-openjdk git ant   
 git clone https://github.com/koto-dev/zcash-swing-wallet-ui.git  
