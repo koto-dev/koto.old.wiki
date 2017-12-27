@@ -21,7 +21,7 @@ Get all that installed, then download and compile koto with the following comman
 cd
 git clone https://github.com/koto-dev/koto.git
 cd koto
-git checkout mad-dev
+git checkout mac-dev
 ./zcutil/build.sh --disable-rust -j
 ```
 
@@ -29,8 +29,9 @@ Then download the proving keys:
 ```
 ./src/fetch-params.sh
 ```
+proving keys include `~/Library/Application\ Support/ZcashParams`
 ## Configuration
-Create the `~/Library/Application\ Support/`koto directory and place a `koto.conf` at `~/Library/Application\ Support/koto/koto.conf` 
+Create the `~/Library/Application\ Support/koto` directory and place a `koto.conf` at `~/Library/Application\ Support/koto/koto.conf` 
 
 ```
 mkdir -p ~/Library/Application\ Support/koto
