@@ -2,7 +2,8 @@
 
 
 ## Get started
-
+### Requirements 
+OS X v10.12 Sierra or later
 ###  Download Binary
 
 https://github.com/koto-dev/koto/releases/download/171228/171228_koto1.0.13_mac_64bit.zip
