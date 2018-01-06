@@ -1,5 +1,6 @@
 # koto mac-devのビルド方法
-
+## 対応OS
+OS X 10.12 Sierra ~
 ### バイナリ版を使用する場合
 こちらからダウンロードしてください。  
 https://github.com/koto-dev/koto/releases/download/171228/171228_koto1.0.13_mac_64bit.zip
