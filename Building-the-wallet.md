@@ -19,13 +19,13 @@ Please remove `-j$(nproc)` if you can not build due to insufficient memory.
 ### Creating koto.conf before running
 > mkdir -p ~/.koto                                                                      
 > echo "rpcuser = username" >> ~/.koto/koto.conf                                                                    
-> echo "rpcpassword = password" >> ~ /.koto/koto.conf  
+> echo "rpcpassword = password" >> ~/.koto/koto.conf  
                                                                  
 Please replace `username` and `password` with your own credentials.                                  
 
 ### addnode
 **NOTE:** Because of DNSSeed, addnode is not always necessary, but if you are not connected to any connections after 5 minutes, please try adding this node to koto.conf with the following command.
-> echo "addnode = 160.16.79.210" >> ~ /. koto / koto.conf
+> echo "addnode = 160.16.79.210" >> ~ /.koto/koto.conf
 
 ### Running the wallet
 If everything is built as said, you should be able to start the wallet!
