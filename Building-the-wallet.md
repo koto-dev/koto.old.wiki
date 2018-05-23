@@ -12,15 +12,15 @@ The summary of the page is as follows.
 > git clone https://github.com/koto-dev/koto.git                            
 > cd koto                                                
 > ./zcutil/fetch-params.sh                                                      
-> ./zcutil/build.sh --disable-rust -j $ (nproc)
+> ./zcutil/build.sh --disable-rust -j$(nproc)
 
-Please remove `-j $ (nproc)` if you can not build due to insufficient memory.
+Please remove `-j$(nproc)` if you can not build due to insufficient memory.
 
 ### Creating koto.conf before running
-> mkdir -p ~ /. koto                                                                      
-> echo "rpcuser = username" >> ~ / .koto / koto.conf                                                                    
-> echo "rpcpassword = password" >> ~ / .koto / koto.conf                                                                   
-
+> mkdir -p ~/.koto                                                                      
+> echo "rpcuser = username" >> ~/.koto/koto.conf                                                                    
+> echo "rpcpassword = password" >> ~ /.koto/koto.conf  
+                                                                 
 Please replace `username` and `password` with your own credentials.                                  
 
 ### addnode
@@ -42,7 +42,7 @@ If you like using GUI instead of the command line, you can build a GUI wallet! (
 > sudo apt - get install git default - jdk ant (Ubuntu runs here)                          
 sudo yum install java - 1.8.0 - openjdk git ant (RedHat / CentOS / Fedora etc run here)                          
 git clone https://github.com /koto-dev/zcash-swing-wallet-ui.git                                         
-cd zcash-swing-wallet-ui /                                                  
+cd zcash-swing-wallet-ui                                                  
 ant-buildfile ./src/build/build.xml                                                  
 chmod u + x ./build/jars/KotoSwingWalletUI.jar                                             
 
@@ -54,12 +54,12 @@ You should be able to execute `KotoSwingWalletUI.jar` if built correctly.
 
 
 ### Mining
-> · Src / koto-cli setgenerate true                                              
+> ·/koto/src/koto-cli setgenerate true                                              
 · gen = 1 in koto.conf
 
 By default settings, Koto will be added to a new address each time they are mined. You can specify the recipient's address with `-mineraddress`                                                
 An example of specifying the number of threads and performing mining with kotod alone is as follows:
-> src/kotod -genproclimit=(number of threads) -gen -mineraddress=(your address goes here) -minetolocalwallet
+> ./koto/src/kotod -genproclimit=(number of threads) -gen -mineraddress=(your address goes here) -minetolocalwallet
 
 If you want a separate CPUMiner, you can use this: https://github.com/koto-dev/cpuminer-yescrypt
 Build and use it to mine.
