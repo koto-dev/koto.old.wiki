@@ -1,11 +1,4 @@
-# koto mac-devのビルド方法
-## 対応OS
-OS X 10.12 Sierra ~
-### バイナリ版を使用する場合
-こちらからダウンロードしてください。  
-https://github.com/koto-dev/koto/releases/download/171228/171228_koto1.0.13_mac_64bit.zip
-
-### 自分でビルドする場合
+# Koto MacOSのビルド方法
 
 ビルドに必要なものをダウンロードします。
 
@@ -15,13 +8,21 @@ Xcode Command Line Tools: https://itunes.apple.com/us/app/xcode/id497799835?mt=1
 ```
 brew install autoconf autogen automake binutils protobuf coreutils wget curl
 ```
+
+OS X YosemiteかOS X El Capitanの場合はllvmもインストールします。
+```
+brew install llvm
+```
+
 すべてのインストールが終わりましたら、ターミナルに以下のコマンドを入力します。
+ただし，OS X YosemiteかOS X El Capitanはzcutil/mac-build.diffをzcutil/mac-10.11.diffに読み替えて下さい。
 ```
 cd
 git clone https://github.com/koto-dev/koto.git
 cd koto
-git checkout mac-dev
-./zcutil/build.sh --disable-rust -j
+git checkout develop
+patch -p1 < zcutil/mac-build.diff
+./zcutil/build.sh
 ```
 
 さらにproving keysもダウンロードします。  
@@ -29,15 +30,15 @@ git checkout mac-dev
 proving keyは`~/Library/Application\ Support/ZcashParams`に入っています。
 
 ```
-./src/fetch-params.sh
+./zcutil/fetch-params.sh
 ```
 ## ファイルの配置場所
 `~/Library/Application\ Support/koto`フォルダを作り、 `koto.conf` を `~/Library/Application\ Support/koto/koto.conf`のように配置します。  
 
 ```
 mkdir -p ~/Library/Application\ Support/koto
-echo "rpcuser=username" >>~/Library/Application\ Support/zcash/zcash.conf
-echo "rpcpassword=password" >>~/Library/Application\ Support/Zcash/zcash.conf
+echo "rpcuser=username" >>~/Library/Application\ Support/koto/koto.conf
+echo "rpcpassword=password" >>~/Library/Application\ Support/koto/koto.conf
 ```
 ## Kotoの使い方
 こちらを御覧ください。  
