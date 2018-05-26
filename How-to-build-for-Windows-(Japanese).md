@@ -1,7 +1,8 @@
 # Koto for Windowsのビルド方法
 
-Ubuntu もしくは Windows Susbsystem for Linuxで以下の作業を行います。
-sudo update-alternatives実行時の選択肢ではposixを選択してください。
+Ubuntu もしくは Windows Subsystem for Linux(WSL)で以下の作業を行います。
+- sudo update-alternatives実行時の選択肢ではposixを選択してください。
+- WSLでのビルドは非常に時間がかかるためUbuntuでビルドすることをお勧めします。
 
 ```
 sudo apt-get install build-essential pkg-config libc6-dev m4 g++-multilib autoconf libtool ncurses-dev unzip git python  python-zmq zlib1g-dev wget bsdmainutils automake curl
