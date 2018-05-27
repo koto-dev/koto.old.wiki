@@ -1,6 +1,6 @@
 # Koto for Windowsのビルド方法
 
-Ubuntu ~~もしくは Windows Subsystem for Linux(WSL)~~ で以下の作業を行います。
+Ubuntu もしくは Windows Subsystem for Linux(WSL) で以下の作業を行います。
 - sudo update-alternatives実行時の選択肢ではposixを選択してください。
 
 ```
