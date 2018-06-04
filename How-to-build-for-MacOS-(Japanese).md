@@ -18,7 +18,7 @@ brew install llvm
 ただし，OS X YosemiteかOS X El Capitanはzcutil/mac-build.diffをzcutil/mac-10.11.diffに読み替えて下さい。
 ```
 cd
-git clone https://github.com/koto-dev/koto.git
+git clone https://github.com/KotoDevelopers/koto.git
 cd koto
 git checkout develop
 patch -p1 < zcutil/mac-build.diff
@@ -43,4 +43,4 @@ echo "rpcpassword=password" >>~/Library/Application\ Support/koto/koto.conf
 ## Kotoの使い方
 こちらを御覧ください。  
 koto.confの配置場所は違いますが使い方は同じです。  
-[Kotoの使い方](https://github.com/koto-dev/koto/wiki/%E8%A7%A3%E8%AA%AC#%E3%83%9E%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0)
+[Kotoの使い方](https://github.com/KotoDevelopers/koto/wiki/%E8%A7%A3%E8%AA%AC#%E3%83%9E%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0)
