@@ -15,7 +15,7 @@ sudo apt-get upgrade
 ```
 sudo apt-get install build-essential pkg-config libc6-dev m4 g++-multilib autoconf libtool ncurses-dev unzip git python python-zmq zlib1g-dev wget bsdmainutils automake curl
 sudo apt-get install mingw-w64
-git clone https://github.com/koto-dev/koto.git
+git clone https://github.com/KotoDevelopers/koto.git
 cd koto
 git checkout develop
 patch -p1 < zcutil/win-build.diff
