@@ -18,7 +18,7 @@ Get all that installed, then download and compile koto with the following comman
 Replace zcutil/mac-build.diff with zcutil/mac-10.11.diff in case of OS X Yosemite or OS X ElCapitan
 ```
 cd
-git clone https://github.com/koto-dev/koto.git
+git clone https://github.com/KotoDevelopers/koto.git
 cd koto
 git checkout develop
 patch -p1 < zcutil/mac-build.diff
@@ -39,4 +39,4 @@ echo "rpcuser=username" >>~/Library/Application\ Support/koto/koto.conf
 echo "rpcpassword=password" >>~/Library/Application\ Support/koto/koto.conf
 ```
 ## How to use koto
-https://github.com/koto-dev/koto/wiki/%E8%A7%A3%E8%AA%AC#%E3%83%9E%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0
+https://github.com/KotoDevelopers/koto/wiki/%E8%A7%A3%E8%AA%AC#%E3%83%9E%E3%82%A4%E3%83%8B%E3%83%B3%E3%82%B0
